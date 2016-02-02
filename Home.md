@@ -12,18 +12,20 @@ $ npm install --global yo bower grunt-cli
 $ npm install --global generator-angular generator-karma
 
 **PASO 4 Comprobar que tenemos todo lo necesario instalado**  
-$ node --version
-$ npm --version       # si no funciona  -> npm install --global npm@latest
-$ git --version        
-$ yo --version        # si no funciona  -> npm install --global yo 
-$ bower --version     # si no funciona  -> npm install --global bower 
-$ grunt --version     # si no funciona  -> npm install --global grunt-cli
-Usar yeoman para crear web
-# 
+$ node --version  
+$ npm --version       # si no funciona  -> npm install --global npm@latest  
+$ git --version          
+$ yo --version        # si no funciona  -> npm install --global yo   
+$ bower --version     # si no funciona  -> npm install --global bower   
+$ grunt --version     # si no funciona  -> npm install --global grunt-cli  
+
+Usar yeoman para crear web  
+
 $ mkdir micarpeta
 $ cd micarpeta
 $ yo
-Clonar repositorio
-# Después de clonar el repositorio a nuestro ordenador
+Clonar repositorio  
+
+**Después de clonar el repositorio a nuestro ordenador**
 $ npm install
 $ bower install
