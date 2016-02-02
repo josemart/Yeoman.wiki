@@ -5,10 +5,10 @@ Seguir los pasos de yeoman o bien los pasos del cuadro gris a continuación
 **descargar e instalar MEAN -> **
 $ https://bitnami.com/redirect/to/86975/bitnami-meanstack-3.2.1-0-windows-installer.exe
 
-**PASO 2 Instalar yo, grunt y bower ( desde Inicio en windows ir a bitnami y abrir "Use Bitnami MEAN stack" )**
+**PASO 2 Instalar yo, grunt y bower ( desde Inicio en windows ir a bitnami y abrir "Use Bitnami MEAN stack" )**  
 $ npm install --global yo bower grunt-cli
 
-**PASO 3 instalar el generador de angular**
+**PASO 3 instalar el generador de angular**  
 $ npm install --global generator-angular generator-karma
 
 #PASO 4 comprobar que tenemos todo lo necesario instalado
