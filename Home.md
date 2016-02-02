@@ -3,7 +3,7 @@ Seguir los pasos de yeoman o bien los pasos del cuadro gris a continuación
 
 **PASO 1**
 **descargar e instalar MEAN -> **
-# https://bitnami.com/redirect/to/86975/bitnami-meanstack-3.2.1-0-windows-installer.exe
+$ https://bitnami.com/redirect/to/86975/bitnami-meanstack-3.2.1-0-windows-installer.exe
 
 # PASO 2 Instalar yo, grunt y bower ( desde Inicio en windows ir a bitnami y abrir "Use Bitnami MEAN stack" )
 $ npm install --global yo bower grunt-cli
